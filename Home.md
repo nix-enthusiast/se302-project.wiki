@@ -96,6 +96,21 @@ AESS follows a **four-layer MVC architecture** under `edu.ieu.se302.examschedule
 
 ---
 
+## Wiki pages
+
+| Page | Contents |
+|---|---|
+| [Installation](Installation) | System requirements, running the installer, uninstalling, file locations |
+| [User Guide](User-Guide) | Step-by-step workflow from import to export |
+| [Input File Formats](Input-File-Formats) | Classroom, enrollment, and reference list formats with examples |
+| [Scheduling Rules](Scheduling-Rules) | Hard rules, search algorithm, limits, optional features |
+| [Architecture](Architecture) | Packages, key classes, Mermaid flow diagram |
+| [Building From Source](Building-From-Source) | JDK 21 + Maven, running tests, building the installer and source ZIP |
+| [Testing](Testing) | Test suite counts by class, test categories, sample datasets |
+| [Team and Contributions](Team-and-Contributions) | Members, areas of responsibility, all 16 merged PRs |
+
+---
+
 ## Team 9 (SE302 — Section 2)
 
 **Supervisor:** İlker Korkmaz
