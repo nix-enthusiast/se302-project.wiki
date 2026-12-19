@@ -68,7 +68,31 @@ AESS follows a **four-layer MVC architecture** under `edu.ieu.se302.examschedule
 
 ## Screenshots
 
-> *Application screenshots (Main Window, Timetable Views, and Offline Help) will be added here upon final v1.0.0 release.*
+### Main Window & Validated Timetable
+![AESS Main Window](<<img width="1600" height="901" alt="WhatsApp Image 2026-12-19 at 12 38 45" src="https://github.com/user-attachments/assets/00ae16b5-8769-4c59-ade1-cea8154cab4c" />>)
+
+
+
+### Coordinated Timetable Views
+![AESS Timetable Views](<<img width="1600" height="655" alt="WhatsApp Image 2026-12-19 at 12 39 51" src="https://github.com/user-attachments/assets/1b2b744d-5903-4b32-a509-c8953f6ed2f2" />
+<img width="1600" height="657" alt="WhatsApp Image 2026-12-19 at 12 40 12" src="https://github.com/user-attachments/assets/92327432-fac5-4d65-bb39-e9b19ed6b67e" />
+<img width="1600" height="656" alt="WhatsApp Image 2026-12-19 at 12 40 42" src="https://github.com/user-attachments/assets/699abd8a-e725-4b20-b4aa-ce484b0eadcf" />>)
+
+
+
+
+### Built-in Offline English Help
+![AESS Offline Help](<
+<img width="1142" height="972" alt="WhatsApp Image 2026-12-19 at 12 41 17" src="https://github.com/user-attachments/assets/9a96d8be-0119-4053-9a5a-c94693e594ca" />
+<img width="1144" height="975" alt="WhatsApp Image 2026-12-19 at 12 42 05" src="https://github.com/user-attachments/assets/bc3912e1-1b73-4ddc-bfe3-2e829f9d829a" />
+<img width="1140" height="970" alt="WhatsApp Image 2026-12-19 at 12 42 16" src="https://github.com/user-attachments/assets/1d65c84e-709d-4d9d-91b5-00a28d51c139" />
+<img width="1142" height="973" alt="WhatsApp Image 2026-12-19 at 12 42 27" src="https://github.com/user-attachments/assets/69cf947b-2cfe-43cf-a7d2-a9a55952f018" />
+<img width="1144" height="971" alt="WhatsApp Image 2026-12-19 at 12 42 37" src="https://github.com/user-attachments/assets/01ee27f6-c1ce-452e-b483-66bda511683a" />>)
+
+
+
+
+
 
 ---
 
